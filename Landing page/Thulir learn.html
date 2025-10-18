@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thulir learn  Tamil Learning Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #fffdf6;
+      color: #333;
+    }
+
+    header {
+      background-color:green;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 1.8em;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc33;
+    }
+
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(to right, #ffefd5, green);
+    }
+
+    .hero h2 {
+      font-size: 2.2em;
+      color: #4b2c20;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.1em;
+      color: #555;
+    }
+    .heading {
+            font-size: 25px;
+            font-weight: bolder;
+            color: rgb(128, 28, 28);
+            margin: 20px 0px 0px 120px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            word-spacing: -0.5px;
+    }
+    .content {
+      font-weight: bold;
+      font-size: 17px;
+      color: rgb(128, 28, 28);
+      margin: 3px 0px 0px 100px;
+      text-indent: 50px;
+      word-spacing: 4px;
+      font-weight: bolder;
+      text-decoration: solid;
+      line-height: 1.2;
+      display: flex;
+      }
+    .photo {
+      margin: -40px 0px 0px 90px;
+      display: flex-end;
+       width: 100%;
+      height: 10%;
+     
+    }
+  
+    .courses {
+      text-align: center;
+      padding: 60px 30px;
+      background-color: #fff;
+    }
+
+    .courses h2 {
+      font-size: 2em;
+      color: #4b2c20;
+      margin-bottom: 40px;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .card {
+       background: linear-gradient(to right, lightgreen, green);;
+      width: 280px;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      color: #4b2c20;
+      font-size: 1.4em;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #555;
+      font-size: 0.95em;
+    }
+
+ 
+    .faq {
+      background: linear-gradient(to right, green, lightgreen);
+      padding: 60px 20px;
+    }
+
+    .faq h2 {
+      text-align: center;
+      color: #4b2c20;
+      font-size: 2em;
+      margin-bottom: 30px;
+    }
+
+    .question {
+      max-width: 700px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      cursor: pointer;
+    }
+
+    .question h4 {
+      font-size: 1.1em;
+      color: #4b2c20;
+    }
+
+    .answer {
+      display: none;
+      color: #555;
+      margin-top: 10px;
+      font-size: 0.95em;
+    }
+
+    .question.active .answer {
+      display: block;
+    }
+
+  
+    footer {
+      background-color: green;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+ 
+  <header>
+    <h1>Thulir-Learn</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#faq">Q&A</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Welcome to Thulir-Learn</h2>
+    <p>Start your journey to learn Tamil — from basics to mastery.</p>
+  </section>
+
+    <p class="heading"><b>Reconnect Your Roots!</b></p><br>
+    <p class="content">
+        Learning Tamil is not just about acquiring a skill—it’s about<br>
+        celebrating your identity, preserving a cultural legacy, and<br>
+        nurturing a bond that transcends generations. Let your journey<br>
+        with Tamil reconnect your linguistic roots and pave the way for<br>
+        a future filled with pride, heritage, and purpose.<img src="learn.jpg" class="photo">
+  <section class="courses" id="courses">
+    <h2>Our Learning Levels</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="seed.jpg" alt="Seed Level">
+        <h3>Seed</h3>
+        <p>Learn Tamil alphabets and basic words — your first step to understanding Tamil.</p>
+      </div>
+      <div class="card">
+        <img src="sprout.jpg" alt="Sprout Level">
+        <h3>Sprout</h3>
+        <p>Build sentences, understand grammar, and improve pronunciation.</p>
+      </div>
+      <div class="card">
+        <img src="tree.webp" alt="Tree Level">
+        <h3>Tree</h3>
+        <p>Achieve fluency with reading, writing, and speaking in Tamil.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2>Q & A</h2>
+    <div class="question">
+      <h4>How do I start learning Tamil?</h4>
+      <div class="answer">Begin with the Seed level — it covers basic Tamil alphabets and pronunciation.</div>
+    </div>
+    <div class="question">
+      <h4>Is T-Learn free to use?</h4>
+      <div class="answer">Yes, all basic courses are free! You can upgrade later for more features.</div>
+    </div>
+    <div class="question">
+      <h4>Can I get a certificate after completing a course?</h4>
+      <div class="answer">Yes! Complete all lessons in a level to receive your digital certificate.</div>
+    </div>
+  </section>
+
+  <footer>
+     2025 T-Learn | Learn Tamil with Love 
+  </footer>
+
+ 
+  <script>
+    const questions = document.querySelectorAll('.question');
+    questions.forEach(q => {
+      q.addEventListener('click', () => {
+        q.classList.toggle('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
